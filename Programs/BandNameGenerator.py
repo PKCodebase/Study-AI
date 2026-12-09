@@ -1,0 +1,6 @@
+print("Welcome to the Band Name Generator.")
+print("What's the name of the city you  grew up in?")
+city = input()
+print("What's your favorite band name?")
+band_name = input()
+print("your brand name could be " + city + " " + band_name)
