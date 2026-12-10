@@ -1,0 +1,22 @@
+word_list = [
+    "python",
+    "java",
+    "programming",
+    "developer",
+    "computer",
+    "keyboard",
+    "monitor",
+    "software",
+    "database",
+    "internet",
+    "variable",
+    "function",
+    "loop",
+    "string",
+    "integer",
+    "algorithm",
+    "hangman",
+    "security",
+    "framework",
+    "application"
+]
